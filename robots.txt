@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://k53.framespringstudio.co.za/sitemap.xml
