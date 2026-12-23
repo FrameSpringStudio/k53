@@ -1,0 +1,68 @@
+{
+ "id": "/",
+ "name": "K53 Practice: Learner's Licence Test SA",
+ "short_name": "K53 Practice",
+ "description": "Free K53 learner's licence practice for South Africa: 601 official road signs, rules and vehicle controls questions, and a timed computer-style mock test, in English and Afrikaans. Works offline.",
+ "start_url": "/?source=app",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f6f4ef",
+ "theme_color": "#16202a",
+ "lang": "en-ZA",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "/s_home.jpg",
+   "sizes": "780x1560",
+   "type": "image/jpeg",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "/s_signs.jpg",
+   "sizes": "780x1560",
+   "type": "image/jpeg",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "/s_mock.jpg",
+   "sizes": "780x1560",
+   "type": "image/jpeg",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "/s_sheet.jpg",
+   "sizes": "780x1560",
+   "type": "image/jpeg",
+   "form_factor": "narrow"
+  }
+ ]
+}
